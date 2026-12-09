@@ -26,8 +26,8 @@ HOST-SUFFIX,openai.com,OpenAI
 HOST-SUFFIX,openaiapi-site.azureedge.net,OpenAI
 HOST-SUFFIX,openaicom.imgix.net,OpenAI
 HOST-SUFFIX,segment.io,OpenAI
-HOST, o207216.ingest.sentry.io
-HOST, o33249.ingest.sentry.io
+HOST, o207216.ingest.sentry.io, OpenAI
+HOST, o33249.ingest.sentry.io， OpenAI
 HOST, js.stripe.com,OpenAI
 HOST-SUFFIX,turn.livekit.cloud,OpenAI
 HOST-KEYWORD,openai,OpenAI
