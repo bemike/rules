@@ -3,9 +3,20 @@ host-suffix, hkex.com.hk, Auto
 host-suffix, xe.com, Auto
 host-suffix, cool18.com, Auto
 host-suffix, vercel.app, Auto
+host-suffix, v2ex.com, Auto
+host-suffix, tradingview.com, Auto
 
-// Github
-host-keyword, github, Auto
+# GitHub (精确匹配，替代 host-keyword)
+host-suffix, github.com, Auto
+host-suffix, githubusercontent.com, Auto
+host-suffix, githubassets.com, Auto
+host-suffix, github.io, Auto
+host-suffix, github.dev, Auto
+host-suffix, githubapp.com, Auto
+host-suffix, githubcopilot.com, Auto
+host-suffix, ghcr.io, Auto
+host-suffix, github.blog, Auto
+host-suffix, githubstatus.com, Auto
 
-//Huggingface
+# Huggingface
 host-suffix, huggingface.co, Auto

@@ -50,3 +50,12 @@ host-suffix, bilicdn4.com, direct
 host-suffix, bilicdn5.com, direct
 host, upos-hz-mirrorakam.akamaized.net, direct
 user-agent, *bili*, direct
+
+# Personal Direct Exceptions (migrated from filter_local)
+host-suffix, tencentyuanbao.com, direct
+host-suffix, myqcloud.com, direct
+host-wildcard, duse*.com, direct
+host, mineru.net, direct
+host-suffix, openxlab.org.cn, direct
+host-suffix, cmbchina.com, direct
+host-suffix, ctrip.com, direct

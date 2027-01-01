@@ -1,7 +1,7 @@
 # NAME: OpenAI + xAI (X.com & Grok) + Meta
 # AUTHOR: bemike
 # 合并自 OpenAI.list、xAI-rules 与精简版 Meta 规则
-# 注意：本列表包含多个目标策略组（OpenAI / Grok / Hong Kong），引用时请不要加 force-policy
+# 注意：本列表包含多个目标策略组（OpenAI / Claude / Gemini / Grok / Hong Kong / reject），引用时请不要加 force-policy
 
 # ==================== OpenAI ====================
 HOST,chat.openai.com.cdn.cloudflare.net,OpenAI
@@ -25,8 +25,25 @@ HOST-SUFFIX,openai.com,OpenAI
 HOST-SUFFIX,openaiapi-site.azureedge.net,OpenAI
 HOST-SUFFIX,openaicom.imgix.net,OpenAI
 HOST-SUFFIX,turn.livekit.cloud,OpenAI
+HOST-SUFFIX,chatgpt.site,OpenAI
+HOST-SUFFIX,oaistatsig.com,OpenAI
+HOST,cdn.openaimerge.com,OpenAI
+HOST,setup.workos.com,OpenAI
+HOST,forwarder.workos.com,OpenAI
+HOST,frontend-apps-multi-region.workos.com,OpenAI
 IP-CIDR,24.199.123.28/32,OpenAI
 IP-CIDR,64.23.132.171/32,OpenAI
+
+# ==================== Claude ====================
+HOST-SUFFIX,anthropic.com,Claude
+HOST-SUFFIX,claude.ai,Claude
+HOST-SUFFIX,claude.com,Claude
+HOST-SUFFIX,claudeusercontent.com,Claude
+
+# ==================== Gemini ====================
+HOST-SUFFIX,gemini.google.com,Gemini
+HOST-SUFFIX,aistudio.google.com,Gemini
+HOST-SUFFIX,generativelanguage.googleapis.com,Gemini
 
 # ==================== xAI (X.com & Grok) ====================
 HOST-SUFFIX,ads-twitter.com,Grok
@@ -62,6 +79,9 @@ HOST-SUFFIX,grok-sandbox.com,Grok
 HOST-SUFFIX,grok.me,Grok
 HOST-SUFFIX,grokipedia.com,Grok
 HOST-SUFFIX,teachx.ai,Grok
+HOST-SUFFIX,cursor.sh,Grok
+HOST-SUFFIX,cursorvm.com,Grok
+HOST-SUFFIX,cursor.com,Grok
 
 # ==================== Meta ====================
 # Meta / Meta AI / Oculus
@@ -96,3 +116,6 @@ HOST-SUFFIX,wa.me,Hong Kong
 
 # Meta 官方 ASN 兜底
 IP-ASN,32934,Hong Kong
+
+# ==================== Reject ====================
+HOST-SUFFIX,app-analytics-services.com,reject
