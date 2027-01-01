@@ -1,7 +1,7 @@
 # NAME: AI & Related Services (OpenAI / Claude / Gemini / xAI / Cursor / Meta)
 # AUTHOR: bemike
 # 合并自 OpenAI.list、xAI-rules 与精简版 Meta 规则
-# 注意：本列表包含多个目标策略组（OpenAI / Claude / Gemini / Grok / Hong Kong / reject），引用时请不要加 force-policy
+# 注意：本列表包含多个目标策略组（OpenAI / Claude / Gemini / xAI / Hong Kong / reject），引用时请不要加 force-policy
 
 # ==================== OpenAI ====================
 HOST,chat.openai.com.cdn.cloudflare.net,OpenAI
@@ -46,42 +46,42 @@ HOST-SUFFIX,aistudio.google.com,Gemini
 HOST-SUFFIX,generativelanguage.googleapis.com,Gemini
 
 # ==================== xAI (X.com & Grok) ====================
-HOST-SUFFIX,ads-twitter.com,Grok
-HOST-SUFFIX,cms-twdigitalassets.com,Grok
-HOST-SUFFIX,periscope.tv,Grok
-HOST-SUFFIX,pscp.tv,Grok
-HOST-SUFFIX,t.co,Grok
-HOST-SUFFIX,tellapart.com,Grok
-HOST-SUFFIX,tweetdeck.com,Grok
-HOST-SUFFIX,twimg.co,Grok
-HOST-SUFFIX,twimg.com,Grok
-HOST-SUFFIX,twimg.org,Grok
-HOST-SUFFIX,twitpic.com,Grok
-HOST-SUFFIX,twitter.biz,Grok
-HOST-SUFFIX,twitter.com,Grok
-HOST-SUFFIX,twitter.jp,Grok
-HOST-SUFFIX,twittercommunity.com,Grok
-HOST-SUFFIX,twitterflightschool.com,Grok
-HOST-SUFFIX,twitterinc.com,Grok
-HOST-SUFFIX,twitteroauth.com,Grok
-HOST-SUFFIX,twitterstat.us,Grok
-HOST-SUFFIX,twtrdns.net,Grok
-HOST-SUFFIX,twttr.com,Grok
-HOST-SUFFIX,twttr.net,Grok
-HOST-SUFFIX,twvid.com,Grok
-HOST-SUFFIX,vine.co,Grok
-HOST-SUFFIX,x.com,Grok
-HOST-SUFFIX,grok.com,Grok
-HOST-SUFFIX,x.ai,Grok
-HOST-SUFFIX,grokusercontent.com,Grok
-HOST-SUFFIX,groktpcontent.com,Grok
-HOST-SUFFIX,grok-sandbox.com,Grok
-HOST-SUFFIX,grok.me,Grok
-HOST-SUFFIX,grokipedia.com,Grok
-HOST-SUFFIX,teachx.ai,Grok
-HOST-SUFFIX,cursor.sh,Grok
-HOST-SUFFIX,cursorvm.com,Grok
-HOST-SUFFIX,cursor.com,Grok
+HOST-SUFFIX,ads-twitter.com,xAI
+HOST-SUFFIX,cms-twdigitalassets.com,xAI
+HOST-SUFFIX,periscope.tv,xAI
+HOST-SUFFIX,pscp.tv,xAI
+HOST-SUFFIX,t.co,xAI
+HOST-SUFFIX,tellapart.com,xAI
+HOST-SUFFIX,tweetdeck.com,xAI
+HOST-SUFFIX,twimg.co,xAI
+HOST-SUFFIX,twimg.com,xAI
+HOST-SUFFIX,twimg.org,xAI
+HOST-SUFFIX,twitpic.com,xAI
+HOST-SUFFIX,twitter.biz,xAI
+HOST-SUFFIX,twitter.com,xAI
+HOST-SUFFIX,twitter.jp,xAI
+HOST-SUFFIX,twittercommunity.com,xAI
+HOST-SUFFIX,twitterflightschool.com,xAI
+HOST-SUFFIX,twitterinc.com,xAI
+HOST-SUFFIX,twitteroauth.com,xAI
+HOST-SUFFIX,twitterstat.us,xAI
+HOST-SUFFIX,twtrdns.net,xAI
+HOST-SUFFIX,twttr.com,xAI
+HOST-SUFFIX,twttr.net,xAI
+HOST-SUFFIX,twvid.com,xAI
+HOST-SUFFIX,vine.co,xAI
+HOST-SUFFIX,x.com,xAI
+HOST-SUFFIX,grok.com,xAI
+HOST-SUFFIX,x.ai,xAI
+HOST-SUFFIX,grokusercontent.com,xAI
+HOST-SUFFIX,groktpcontent.com,xAI
+HOST-SUFFIX,grok-sandbox.com,xAI
+HOST-SUFFIX,grok.me,xAI
+HOST-SUFFIX,grokipedia.com,xAI
+HOST-SUFFIX,teachx.ai,xAI
+HOST-SUFFIX,cursor.sh,xAI
+HOST-SUFFIX,cursorvm.com,xAI
+HOST-SUFFIX,cursor.com,xAI
 
 # ==================== Meta ====================
 # Meta / Meta AI / Oculus
